@@ -1,6 +1,6 @@
 # Neko Tuner | Personalized Ads Notice (EN)
 
-**Language:** [[neko-tuner-ads-ko|한국어]] · [[neko-tuner-ads-en|English]] · [[neko-tuner-ads-ja|日本語]]
+**Language:** [[neko-tuner-ads-ko|한국어]] · [[neko-tuner-ads-ja|日本語]]
 
 > ℹ️ This page explains iOS **App Tracking Transparency (ATT)** and **personalized ads**.  
 > You can use all features even if you don’t allow tracking; **contextual (non-personalized) ads** will be shown instead.
