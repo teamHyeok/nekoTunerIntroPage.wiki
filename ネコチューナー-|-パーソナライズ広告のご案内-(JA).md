@@ -1,6 +1,5 @@
 # ネコチューナー | パーソナライズ広告のご案内 (JA)
 
-**言語:** [[neko-tuner-ads-ko|한국어]] · [[neko-tuner-ads-en|English]] · [[neko-tuner-ads-ja|日本語]]
 
 > ℹ️ このページは iOS の **ATT（App Tracking Transparency）** と **パーソナライズ広告**について説明します。  
 > 許可しなくても機能はそのまま利用でき、**コンテキスト（非パーソナライズ）広告**のみ表示されます。
