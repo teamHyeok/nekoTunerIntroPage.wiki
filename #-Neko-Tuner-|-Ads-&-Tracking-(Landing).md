@@ -1,7 +1,7 @@
 # 네코 튜너 | 광고 맞춤설정 안내 (Landing)
 
 **Language / 언어 / 言語:**  
-[[neko-tuner-ads-ko|한국어 상세]] · [[neko-tuner-ads-en|English detail]] · [[neko-tuner-ads-ja|日本語 詳細]]
+[[neko-tuner-ads-ko|neko‐tuner‐ads‐ko|한국어 상세]] · [[neko-tuner-ads-en|English detail]] · [[neko-tuner-ads-ja|日本語 詳細]]
 
 > 🔒 iOS **ATT(앱 추적 투명성)** 및 **광고 맞춤설정**에 대한 간단 안내입니다.  
 > 동의하지 않아도 앱 기능은 그대로 이용할 수 있으며, 이 경우 **문맥 기반(비개인화)** 광고만 표시됩니다.
